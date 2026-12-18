@@ -1,0 +1,7 @@
+[
+  {"id":"lamp-switch-on","scope":{"project":"station","entity":"lamp","field":"state"},"kind":"set","value":"on"},
+  {"id":"lamp-dim-proposal","scope":{"project":"station","entity":"lamp","field":"state"},"kind":"propose","value":"dim"},
+  {"id":"lamp-dim-verified","scope":{"project":"station","entity":"lamp","field":"state"},"kind":"confirm","target":"lamp-dim-proposal"},
+  {"id":"test-bench-stop","scope":{"project":"sandbox","entity":"lamp","field":"state"},"kind":"set","value":"off"},
+  {"id":"test-bench-cleared","scope":{"project":"sandbox","entity":"lamp","field":"state"},"kind":"clear"}
+]

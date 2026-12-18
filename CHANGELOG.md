@@ -1,0 +1,20 @@
+# Changelog
+
+Research labels (V3–V32.2) are chronological experiment identifiers, not public package releases. This changelog does not claim that any tagged release was shipped.
+
+## Unreleased · full reference candidate
+
+- Bring together offline reference examples for structured compression, finite procedure and skill learning, one-box planning, and scoped typed memory.
+- Add a CPU-only source smoke check and independent component demos. Historical GPU studies are **not** rerun by these entry points.
+- Distinguish observed facts, conditional rules and plans, abstention, and revocation. Test that an invalidated procedure cannot supply a new prediction and that earlier measurements remain available.
+- Capture the positive and negative outcomes, comparator sizes, evaluation denominators, and scope boundaries in the [English](docs/research/CHRONOLOGY.md) and [Russian](docs/research/CHRONOLOGY.ru.md) chronology.
+- Leave redistribution and public release conditional on owner, licensing and release-quality review. Closed artifacts, model weights, unpublished traces and private services are not staged.
+
+## Historical research milestones
+
+- **V3–V23:** early structured-weight, compressed representation, memory and retrieval experiments. The historical source archive is for inspection; it is not part of the runnable reference suite. See the [early chronology](docs/research/EARLY_CHRONOLOGY.md).
+- **V24–V26:** compact representation and exact selected-coordinate experiments. Smaller independent language students did not preserve teacher quality; exact arithmetic in a constructed family is not evidence of general model compression.
+- **Parallel B3–B4:** include selected historical statistics, small compact readers, and mathematical checks for inspection. This does not ship the original evaluation cohorts or rerun their results. See [the archive notes](research/parallel-b/README.md).
+- **V27–V29:** equal-byte controls on real model projections. Initial method lost to scalar; a correction helped one selected projection, but next-token BPT superiority over a simple constant-bias control was not established.
+- **V30–V31 / Workshop:** bounded acquisition, restart, composition and independent geometric checks. Strong histories, tables and normal cache baselines tied on important quality/call metrics; wins on reconstruction do not establish end-to-end economic gain.
+- **V32.0–V32.2:** small-model reads, typed queries and independent field selection over controlled Russian questions. Latest primary gates did not pass; guarded and oracle interventions remain separate diagnostics.

@@ -1,0 +1,60 @@
+# Virtual60 research chronology · V24–V32.2
+
+[Русская версия](CHRONOLOGY.ru.md) · [Project statement](../../README.md)
+
+This is a sanitized account of completed historical experiments, not a reproduction bundle. Version labels name research stages, not public package releases. Closed inputs, raw generations, weights and original run archives are omitted. The CPU candidate is meant to reproduce **selected mechanisms and failure handling**, not the historical GPU studies. Results below have different cohorts and denominators; do not aggregate them into a single capability score.
+
+## V24–V26: representation, compression and exact arithmetic
+
+The structured layer that gave the project its name is a sum of four Kronecker products, each composed of ten 8×8 factors. It can define a 2³⁰ × 2³⁰ matrix using 4 × 10 × 8² = 2,560 trainable coefficients. 2⁶⁰ is the number of **formal entries** of that dependent representation, not the number of learned parameters. It does not imply dense-model throughput, output size, or language competence.
+
+| Stage | What was measured | What the result supports |
+|---|---|---|
+| **V24 — independent compressed students** | Three artifacts used file budgets near 10×, 100×, and 1,000× relative to 3,087,428,608 bytes of teacher weights. The best original student by next-token accuracy occupied **30,800,125 bytes**, scored **22.84%** versus the teacher's **40.96%** over **131,072** held-out token positions; BPT **6.577** vs **4.182**. | The smaller file was runnable, but none retained teacher quality. The ratio compares teacher weight bytes with student artifact bytes, not complete software, memory, or losslessly recoverable weights. |
+| **V24.1 — readout diagnosis** | On **8,192** positions in eight books, weighting the 10× readout by activations rather than a weight-only construction raised teacher top-choice agreement **12.54% → 68.88%**. | This isolation uses the teacher's hidden states. It is not standalone student accuracy or proof of the structured layer. |
+| **V24.2–V24.3 — shared codebook updates** | At unchanged table size, the 1,000× student moved **16.94% → 17.27%** next-token accuracy in V24.2. V24.3 used **eight other books and 65,536 positions**: BPT ↓**0.050** (100×) and **0.125** (1,000×). | Evidence for modest representation tuning on these cohorts. The 100× accuracy interval included zero; a Kron advantage over an equal-size ordinary branch was not established. Teacher pretraining overlap is unknown. |
+| **V24.4–V24.5 — stronger controls** | At equal comparison conditions on **16 books**, corrections improved BPT but the original group assignment did not beat a permutation. Later gradient-selected directions beat fixed and random directions by **0.00686** and **0.00790** BPT respectively. | Both later improvements were smaller than the prespecified **0.01** minimum. Changing assignments or sharing weights does not by itself establish the intended mechanism. |
+| **V24.6 — rare-token probability** | In **262,144** next-token targets across both languages, there were **10,649** rare targets. A two-pass correction improved rare loss by **0.13334 BPT** versus its one-pass control and passed the eight scoped checks. Rare top-1 was **0/10,649 for every variant**. | Rare group probability improved, not the ability to select the right rare token. One-thread readout for a 128-token context took **23.06 ms** versus **10.43 ms**; this is not a deployment speedup. |
+| **V26.0 — exact procedural access** | For a constructed Hadamard–ReLU example, rank two at input became rank **32,768** after ReLU. Two independent methods agreed on **21,840** dense reference coordinates at smaller sizes and **1,024** sampled coordinates at n = 32,768. | Exact **selected-coordinate access** despite high rank. The large arrays were not materialized. Exact sparsity and high rank coexist in this case; neither implies small total output or a generally useful language layer. |
+
+The cited evidence does not establish a separate V25 result for this candidate; no number is interpolated between V24 and V26. There is also no verified claim that a complete compact model trains or runs on a physical 2 GB accelerator. File bytes, allocator counters, board VRAM and host memory answer different questions.
+
+## V27–V29: equal-byte tests on real model weights
+
+Here EX is **squared output error divided by reference output energy**; it can exceed 100%. Lower is better. BPT is negative log-probability of the observed token in bits, not the fraction of correct top picks. Results from one projection are not results for an entirely compressed model.
+
+| Stage | Comparison | Limit |
+|---|---|---|
+| **V27 / V27.1 — compression pilot and attribution** | Four real projections × two languages at a recorded **5,305,856 bytes per method**. Mean EX: ordinary group-scalar **42.19%**, SafeRoute **62.01%**. Scalar won all eight cells. | **No-go** for this configuration. Later attribution found that the late output projection dominated the gap; removing it still left SafeRoute behind. No claim about all structured methods. |
+| **V28 — selected projection** | Identical **388,256-byte** budget; **24** new authored documents, **2,610** positions. For a late output projection, scalar EX **84.5461%** vs activation-weighted rank-four correction **14.1217%**. | Passed the preregistered output-error gate for **one** projection chosen after V27. This was dense evaluation, not deployment memory, speed, or accuracy of an entirely compressed model. |
+| **V29 — effects on next-token scores** | Replaced only that projection in a frozen model; **32** new authored documents and **14,723** targets. At equal candidate bytes, scalar **4.323042 BPT**, rank-four **4.253707**, bias-only **4.254665**. | Rank-four improved on scalar. Rank-four − bias-only **−0.000957 BPT**, interval **[−0.002510,+0.000453]**: BPT superiority over the simpler control was not established. No extrapolation to other layers. |
+
+The original comparison studies used established third-party models and GPU evaluation. Their parameters, corpora and runtime assets are **not** release dependencies. The release neither confers redistribution rights nor re-implements every unpublished experiment.
+
+## V30–V31: memory, learned operations and controlled plans
+
+| Stage | Checked outcome | Stronger control or limitation |
+|---|---|---|
+| **V30.0** — recover a hidden transform | Cold, raw history and saved skill each solved **96/96** new goals. Median **4 / 1 / 1** calls. | Acquisition originally took 4 calls. Skill and history tied on quality and calls; skill file **486 B**, raw history **366 B**. |
+| **V30.1** — compose operations after restart | Both persisted representations produced **144/144** shortest plans. All **288** wrong-world cross-runs stopped at the first discrepancy. | Only a registered artificial operation set. Conditional composition is not proof of arbitrary software control. |
+| **V30.2** — separate a good guess from certification | Memory ranked strongly in related cases, but was wrong first in **24/24** constructed twins. With a third witness, every regime certified **96/96**. | Reordering hypotheses did not save a strict probe. |
+| **V30.3** — declared shared structure | A true common contract reduced 3 probes to 2. On six tasks, **18** with resets, **13** with continuous acquisition, **12** with a prepaid anchor or **15** including separate anchor acquisition. | The shared law was assumed, not discovered. In **96/96** concealed contract violations a 2-probe conditional answer was wrong and the audit mattered. |
+| **V30.4** — active search and exceptions | Active and a strong fixed pair both found **48/48** catalogue laws; random **40/48**. All **12** paired exception audits located contradictory evidence. | A unique catalogue fit can fail outside it. Rejecting a forecast did not erase observed facts. |
+| **V30.5 / V30.6** — procedures and a local demo | **53,646** syntactic trees collapsed to **533** finite functions. On 96 nonlinear goals, active vs fixed: **5 vs 11** successes at 5 calls, **95 vs 82** at 7, **96 vs 96** at 9. AST receipts **75–76 B** vs best exact table **79 B** (same evidence framing). | Early comparison favors different methods at different budgets. A few saved bytes do not measure memory for the whole application. The local demo uses a finite grammar and a controlled fault, not arbitrary tools. |
+| **V31-A.0/A.1** — learned intermediates across processes | In A.0 program, flat replay and exact tables all solved **94/96**; the main gain gate failed. In A.1 all six modes solved **364/369**, five abstentions, **3,321** actual probes per mode. | Program state avoided repeating some reconstruction; ordinary memoization also removed replay after its first session. No improvement in accuracy, target probes, or demonstrated wall time versus equivalent tables. |
+
+### Workshop B.0 and B.1: independent bounded geometry
+
+In B.0 all **216** opaque commands across **24** worlds were identified. Active acquisition used **240** calls versus **360** at a strong fixed schedule, and both and a strong raw-history replay that re-inferred the rules matched **6,912/6,912** unseen-pose checks after restart. Literal exact lookup abstained on every unseen pose. Call count is not CPU speed. In B.1 all three bounded planners reached **480/480** shortest goals with no tool calls while planning; all **48** cross-runs with wrong memory stopped on their first discrepancy. Transferred cache assistance reduced search only on familiar transformation patterns. No net gain in total work including rehearsals or reliable wall-time gain was demonstrated. “Workshop” here means **one artificial integer-coordinate Box**, not real CAD, robotics or geometry generation.
+
+## V32.0–V32.2: language interpretation is a different bottleneck
+
+- **V32.0.** In a separate controlled cloud cohort of **96** synthetic Russian questions per context window, raw retrieval: **17/96** short, **12/96** long; structured event prompt: **13/96** short, **6/96** long; oracle-selected *raw excerpts* **20/96** in both. The windows reuse the same questions. Technical IDs often displaced valid answers; a post-hoc prefix lookup is a system diagnostic, not a revised model score. An interrupted local trial is not pooled with this cohort.
+- **V32.1.** A fixed small model proposed a typed query and a deterministic controller resolved it: **155/272** exact versus **78/272** for direct answering without technical IDs. The preregistered reliability gate failed. Replacing the field with the gold field gave **237/272** post hoc, a diagnostic that **was not available to the model**.
+- **V32.2.** On **320** new questions in **16** synthetic worlds, A baseline **130/320**, B lexical **116/320**, C BM25 field selection **137/320**, D neural field selection **143/320**, E fixed agreement rule **149/320**. On uniquely scored fields, C **184/288 (63.9%)** vs D **108/288 (37.5%)**. End-to-end D−C **+1.875 pp**, paired world-bootstrap 95% CI **[−5.31,+8.76] pp**. No primary arm passed the preregistered gates. Extra guarded runs are diagnostic only. Field accuracy, valid refusal and final-answer accuracy are separate.
+
+These were controlled historical model evaluations under pinned conditions, not the staged CPU demo. None establishes a comparison with GPT, general open-world reasoning, contributor adoption, or deployment reliability.
+
+### Evidence references and reproducibility scope
+
+The entries above are summarized from the completed V24/V24.1–V24.6 reports, V26.0 independent arithmetic checks, V27 pilot/attribution, V28 and V29 outputs, V30.0–V30.6 and V31-A.0/A.1 reports, Workshop B.0/B.1, V32.0 archive diagnostics, and V32.1/V32.2 reports. Those version labels identify the evidence reviewed. No link in this document implies that private archives, datasets, model outputs, or run identities are publicly available. A small public test can demonstrate a mechanism without independently replicating historical estimates.

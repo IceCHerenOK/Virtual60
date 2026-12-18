@@ -1,0 +1,22 @@
+from vq import *
+import argparse
+p=argparse.ArgumentParser()
+p.add_argument('prompt',nargs='?',default='ROMEO:\nI ')
+p.add_argument('--model',choices=['kron','dense'],default='kron')
+p.add_argument('--length',type=int,default=200)
+p.add_argument('--temperature',type=float,default=.85)
+args=p.parse_args()
+if args.temperature<=0 or args.length<0 or any(c not in alphabet for c in args.prompt):
+    p.error('Use a positive temperature, nonnegative length and characters from '+repr(''.join(alphabet)))
+t.set_num_threads(1)
+w=decode5((folder/(args.model+'0-8.tuned')).read_bytes()); m=lambda k:forward(k,w,args.model)
+t.manual_seed(42)
+text=args.prompt
+with t.no_grad():
+    for _ in range(args.length):
+        x=t.tensor([[alphabet.index(c) for c in text[-9:].rjust(9)]])
+        logits=m(inputs(x,args.model))
+        text+=alphabet[t.multinomial((logits/args.temperature).softmax(-1),1).item()]
+print(text)
+
+
