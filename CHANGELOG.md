@@ -1,14 +1,18 @@
 # Changelog
 
-Research labels (V3–V32.2) are chronological experiment identifiers, not public package releases. This changelog does not claim that any tagged release was shipped.
+Research labels are chronological experiment identifiers, not package release versions.
 
-## Unreleased · full reference candidate
+## Unreleased · documentation
+
+- Clarify the public release status and add an [up-to-date research status](docs/research/STATUS.md).
+
+## [0.1.0](https://github.com/IceCHerenOK/Virtual60/releases/tag/v0.1.0) · 2026-12-18
 
 - Bring together offline reference examples for structured compression, finite procedure and skill learning, one-box planning, and scoped typed memory.
 - Add a CPU-only source smoke check and independent component demos. Historical GPU studies are **not** rerun by these entry points.
 - Distinguish observed facts, conditional rules and plans, abstention, and revocation. Test that an invalidated procedure cannot supply a new prediction and that earlier measurements remain available.
 - Capture the positive and negative outcomes, comparator sizes, evaluation denominators, and scope boundaries in the [English](docs/research/CHRONOLOGY.md) and [Russian](docs/research/CHRONOLOGY.ru.md) chronology.
-- Leave redistribution and public release conditional on owner, licensing and release-quality review. Closed artifacts, model weights, unpublished traces and private services are not staged.
+- Publish the project-controlled source under Apache-2.0. Closed artifacts, model weights, unpublished traces and private services are not included.
 
 ## Historical research milestones
 

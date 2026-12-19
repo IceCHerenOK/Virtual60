@@ -1,8 +1,8 @@
 # Virtual60
 
-[Русский README](README.ru.md) · [Research chronology](docs/research/CHRONOLOGY.md) · [Changelog](CHANGELOG.md)
+[Русский README](README.ru.md) · [Research chronology](docs/research/CHRONOLOGY.md) · [Changelog](CHANGELOG.md) · [Current research status](docs/research/STATUS.md#english)
 
-Virtual60 is a research toolkit for asking a narrow question: **when does a compact representation or saved experience help, and how can we tell a supported answer from a conditional plan?** The project grew from structured linear algebra and model-compression experiments into tests of evidence, learned operations, and reproducible restart behavior. This release candidate presents offline reference examples. It is not a new general-purpose language model, a CAD system, or an autonomous application agent.
+Virtual60 is a research toolkit for asking a narrow question: **when does a compact representation or saved experience help, and how can we tell a supported answer from a conditional plan?** The project grew from structured linear algebra and model-compression experiments into tests of evidence, learned operations, and reproducible restart behavior. The public source release presents offline reference examples. It is not a new general-purpose language model, a CAD system, or an autonomous application agent.
 
 ## Try the offline reference examples
 
@@ -50,6 +50,6 @@ Some experiments used a third-party model and dense GPU evaluation. Their data, 
 
 ## License and release status
 
-[Apache License 2.0](LICENSE) is the selected license for project-controlled material in this draft. Existing third-party notices and terms, where applicable, are not replaced by this license. No third-party model weights, corpora or private assets are included. This is a local release candidate, not a public release or a claim that hosted CI or external replication has passed.
+[Virtual60 v0.1.0](https://github.com/IceCHerenOK/Virtual60/releases/tag/v0.1.0) is the first public source release. Project-controlled material is licensed under the [Apache License 2.0](LICENSE); existing third-party notices and terms remain applicable. No third-party model weights, corpora or private assets are included. The [release smoke run](https://github.com/IceCHerenOK/Virtual60/actions/runs/50291795250) passed on Windows and Ubuntu with Python 3.10 and 3.13. It does not independently replicate the research archive.
 
 The smoke command reproduces the CPU examples and regression checks. Historical reports distinguish metrics computed from previously saved results from model runs performed on GPU; neither is rerun by the smoke command. Do not copy closed fixtures, private results, account data, GPU artifacts or weights into outside issues or pull requests.
