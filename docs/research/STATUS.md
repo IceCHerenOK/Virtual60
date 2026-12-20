@@ -1,8 +1,18 @@
 # Virtual60 research status
 
-19 December 2026 · [English](#english) · [Русский](#русский)
+20 December 2026 · [English](#english) · [Русский](#русский)
 
 ## English
+
+### 20 December: learning a filter from examples (AD-16.9d)
+
+**NO-GO.** On synthetic length-8 sequences with two demonstrations, an unambiguous mask and a novel feature combination, the lookup control scored **642/2,229 (28.8%)**, the linear predictor **905/2,229 (40.6%)**, and the small neural network **753/2,229 (33.8%)**. The denominator pools 743 cases over three seeds, not 2,229 independent cases. The neural network lost in 11 of 12 final held-out rule-group × seed comparisons and tied in one; none cleared the preset gates. The 528-parameter linear model and 7,312-parameter network used the same examples and update counts, not equal storage or compute.
+
+In a separate synthetic test with one known example, **1,439 of 1,806** initially ambiguous cases had an eligible extra demonstration among eight options. Candidate answers were hidden during selection; candidates sharing a feature vector with the query were excluded. On eligible cases, targeted selection resolved **53.44%**, maximum information gain **52.47%**, and uniform choice **39.89%** (averaged over eligible choices). Across all initially ambiguous cases, counting unavailable selections as unresolved, the rates were **42.58%, 41.81%, and 31.78%**. The advantage over information gain is under one percentage point and is not established as robust.
+
+**Next, planned (AD-17):** compare frozen compact neural and statistical predictors and their mixtures on independent English and Russian documents, under separately matched storage and latency budgets. No result or release change is claimed.
+
+### 19 December: evidence retrieval and intent selection
 
 The newest results separate **finding supported evidence** from **understanding which fact was requested**. They are synthetic research checks, not changes to the [v0.1.0 release](https://github.com/IceCHerenOK/Virtual60/releases/tag/v0.1.0) or new runtime features.
 
@@ -23,6 +33,16 @@ The strict answer gain was **+16.67 percentage points** (95% paired bootstrap in
 Only aggregate results are reported here. The private evaluation fixtures, per-question outputs, and pretrained model weights are not part of this repository. The public smoke suite does not reproduce these metrics.
 
 ## Русский
+
+### 20 декабря: вывод фильтра по примерам (AD-16.9d)
+
+**NO-GO.** На синтетических последовательностях длиной 8 с двумя демонстрациями, однозначной маской и новой комбинацией признаков табличный метод набрал **642/2 229 (28,8%)**, линейная модель **905/2 229 (40,6%)**, небольшая нейросеть **753/2 229 (33,8%)**. Это 743 случая на каждую из трёх инициализаций, а не 2 229 независимых случаев. Нейросеть проиграла линейной модели в 11 из 12 финальных сравнений по группам правил и инициализациям и один раз сыграла вничью. Ни одно сравнение не прошло пороги. У моделей 528 и 7 312 параметров соответственно; одинаковыми были примеры и число обновлений, а не память и вычислительный бюджет.
+
+В отдельном опыте из **1 806** изначально неоднозначных случаев подходящий дополнительный пример нашёлся в **1 439**. При выборе из восьми вариантов ответы были скрыты; примеры, делившие хотя бы один вектор признаков с запросом, исключались. Среди случаев с доступным выбором целевой метод разрешил **53,44%**, максимум информационного выигрыша **52,47%**, случайный выбор в среднем **39,89%**. Если учитывать и случаи без подходящих вариантов, это **42,58%, 41,81% и 31,78%**. Преимущество над информационным выигрышем меньше одного процентного пункта, его устойчивость не подтверждена.
+
+**Дальше, в плане (AD-17):** сравнить компактную нейросеть, статистические модели и их смеси на независимых русских и английских документах. Сопоставлять по памяти и по времени отдельно. Результаты этого этапа ещё не получены, выпуск не менялся.
+
+### 19 декабря: поиск доказательств и выбор поля
 
 Последние проверки разделяют две задачи: **найти подтверждение** и **понять, какой факт попросили**. Это исследования на вымышленных проектах, а не новые функции [публичного выпуска v0.1.0](https://github.com/IceCHerenOK/Virtual60/releases/tag/v0.1.0).
 
