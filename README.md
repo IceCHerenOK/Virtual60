@@ -2,6 +2,8 @@
 
 [Русский README](README.ru.md) · [Research chronology](docs/research/CHRONOLOGY.md) · [Changelog](CHANGELOG.md) · [Current research status](docs/research/STATUS.md#english)
 
+**21 December 2026 · [Routing across four KN5 indexes](docs/research/AD17.md)**. Macro top-1 rose from 25.78% to 33.16% across eight panels. Technical accuracy fell in both languages. Transfer to new authors remains untested.
+
 Virtual60 is a research toolkit for asking a narrow question: **when does a compact representation or saved experience help, and how can we tell a supported answer from a conditional plan?** The project grew from structured linear algebra and model-compression experiments into tests of evidence, learned operations, and reproducible restart behavior. The public source release presents offline reference examples. It is not a new general-purpose language model, a CAD system, or an autonomous application agent.
 
 ## Try the offline reference examples

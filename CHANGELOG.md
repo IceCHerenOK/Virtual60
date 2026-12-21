@@ -4,6 +4,8 @@ Research labels are chronological experiment identifiers, not package release ve
 
 ## Unreleased · documentation
 
+- 2026-12-21 · Added [AD-17 comparisons](docs/research/AD17.md), per-seed aggregates and an offline arithmetic check. No change to the released models or APIs.
+
 - Clarify the public release status and add an [up-to-date research status](docs/research/STATUS.md).
 
 ## [0.1.0](https://github.com/IceCHerenOK/Virtual60/releases/tag/v0.1.0) · 2026-12-18
