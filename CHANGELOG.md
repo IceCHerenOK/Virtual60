@@ -4,6 +4,8 @@ Research labels are chronological experiment identifiers, not package release ve
 
 ## Unreleased · documentation
 
+- **[Mini v6.1 to v8](docs/research/AD18.md)** · On 403 answerable English questions, Mini v7 scored 48 exact answers, v8 scored 41 and Qwen scored 143. [Next experiment](ROADMAP.md#mini-v9).
+
 - 2026-12-21 · Added [AD-17 comparisons](docs/research/AD17.md), per-seed aggregates and an offline arithmetic check. No change to the released models or APIs.
 
 - Clarify the public release status and add an [up-to-date research status](docs/research/STATUS.md).

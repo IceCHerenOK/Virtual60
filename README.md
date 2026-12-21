@@ -1,5 +1,7 @@
 # Virtual60
 
+**[Mini v6.1 to v8](docs/research/AD18.md)** · On 403 answerable English questions, Mini v7 scored 48 exact answers, v8 scored 41 and Qwen scored 143. [Next experiment](ROADMAP.md#mini-v9).
+
 [Русский README](README.ru.md) · [Research chronology](docs/research/CHRONOLOGY.md) · [Changelog](CHANGELOG.md) · [Current research status](docs/research/STATUS.md#english)
 
 **21 December 2026 · [Routing across four KN5 indexes](docs/research/AD17.md)**. Macro top-1 rose from 25.78% to 33.16% across eight panels. Technical accuracy fell in both languages. Transfer to new authors remains untested.

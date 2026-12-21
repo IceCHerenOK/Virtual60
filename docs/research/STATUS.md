@@ -4,6 +4,8 @@
 
 ## English
 
+**[Mini v6.1 to v8](AD18.md)** · On 403 answerable English questions, Mini v7 scored 48 exact answers, v8 scored 41 and Qwen scored 143. [Next experiment](../../ROADMAP.md#mini-v9).
+
 ### 21 December · [Neural and statistical mixtures (AD-17)](AD17.md)
 
 The strongest PHP baseline used the larger network with the original KN5. Expanding that index hurt both languages. Learned soft routing improved top-1 over that baseline in six of eight panels, with losses on both PHP panels. The pilot reused texts and did not match memory or latency. Next, test unseen authors and technical documents.
@@ -36,6 +38,8 @@ The strict answer gain was **+16.67 percentage points** (95% paired bootstrap in
 Only aggregate results are reported here. The private evaluation fixtures, per-question outputs, and pretrained model weights are not part of this repository. The public smoke suite does not reproduce these metrics.
 
 ## Русский
+
+**[Mini v6.1–v8](AD18.md)** · На 403 английских вопросах с ответом в тексте Mini v7 дала 48 точных ответов, v8 — 41, Qwen — 143. [План Mini v9](../../ROADMAP.md#mini-v9).
 
 ### 21 декабря · [Нейросеть и статистические словари (AD-17)](AD17.md)
 

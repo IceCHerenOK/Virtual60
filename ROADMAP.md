@@ -11,3 +11,13 @@
 Historical GPU reproduction, natural-language extraction, unbounded tool use and downstream whole-system savings are **not promised** by these stages. Keep future evaluation inputs out of the runnable examples. Treat accuracy gains on one synthetic family as a hypothesis for new data, not evidence of arbitrary transfer.
 
 Before a public release, obtain a file-level rights and provenance decision, confirm that no closed data or artifacts are included, and rerun checks on the exact candidate. Keep a documented exclusion when permissions or reproducibility cannot be established. See the [source guide](docs/research/ORIGINALS.md), [early results](docs/research/EARLY_CHRONOLOGY.md), and [later results](docs/research/CHRONOLOGY.md).
+
+## Mini v9
+
+[Previous evidence](docs/research/AD18.md) · Proposed evaluation, no v9 result yet.
+
+1. Keep Mini v7 and v8 frozen. Save both the proposed answer and the final decision. Measure how often the filter discards a correct span.
+2. Separate calibration from evaluation by source document. Include questions with and without evidence. Use the old 403 questions for diagnostics only. Freeze thresholds on calibration before scoring.
+3. Compare a simple recalibrated threshold, a learned decision using links, a matched version without links, both frozen models and Qwen2.5-1.5B-Instruct with the same passages.
+4. Require more correct answers at no higher false-answer rate on unsupported questions. Report counts, answerable refusals, coverage, exact match, word F1 and paired document intervals. Treat uncertain improvements as inconclusive.
+5. Cap unpacked Mini code and weights at 1,500,000 bytes. Account for runtime memory and latency separately. Keep training private. Verify model bytes and replay predictions before recommending a change.
