@@ -1,8 +1,12 @@
 # Virtual60 research status
 
-21 December 2026 · [English](#english) · [Русский](#русский)
+22 December 2026 · [English](#english) · [Русский](#русский)
 
 ## English
+
+### 22 December · [Compact-core distillation and factual retention](COREKD-COREFACT-2026-12-22.md)
+
+**CoreKD1 NO-GO:** ordinary continuation outperformed KD at matched incremental cost in both languages. **CoreFact teacher NO-GO:** constrained eight-choice selection improved to 194/384 EN and 204/384 RU, while open exact was 32/384 and 12/384. Correct refusal and strict paired-key gates did not pass. One teacher seed was evaluated; no student training, fresh diagnostic follow-up, or model release. Research paused at this checkpoint.
 
 **[Mini v6.1 to v8](AD18.md)** · On 403 answerable English questions, Mini v7 scored 48 exact answers, v8 scored 41 and Qwen scored 143. [Next experiment](../../ROADMAP.md#mini-v9).
 
@@ -38,6 +42,10 @@ The strict answer gain was **+16.67 percentage points** (95% paired bootstrap in
 Only aggregate results are reported here. The private evaluation fixtures, per-question outputs, and pretrained model weights are not part of this repository. The public smoke suite does not reproduce these metrics.
 
 ## Русский
+
+### 22 декабря · [Дистилляция компактного ядра и запоминание фактов](COREKD-COREFACT-2026-12-22.md#русский)
+
+**CoreKD1 NO-GO:** при равном вычислительном бюджете обычное обучение выиграло у переноса знаний. **CoreFact NO-GO:** выбор из восьми вариантов улучшился до 194/384 EN и 204/384 RU, но свободные точные ответы — лишь 32/384 и 12/384. Пороги отказа и парного предпочтения не пройдены. Проверили одну инициализацию учителя; ученика не обучали, модель не выпускали. Исследования приостановлены.
 
 **[Mini v6.1–v8](AD18.md)** · На 403 английских вопросах с ответом в тексте Mini v7 дала 48 точных ответов, v8 — 41, Qwen — 143. [План Mini v9](../../ROADMAP.md#mini-v9).
 
