@@ -1,5 +1,7 @@
 # Virtual60
 
+**22 December 2026 · [Compact-core distillation and factual retention](docs/research/COREKD-COREFACT-2026-12-22.md).** Equal-cost CE beat KD; the teacher learned partial paired-key preferences but failed dependable factual recall and refusal. Research paused at this checkpoint.
+
 **[Mini v6.1 to v8](docs/research/AD18.md)** · On 403 answerable English questions, Mini v7 scored 48 exact answers, v8 scored 41 and Qwen scored 143. [Next experiment](ROADMAP.md#mini-v9).
 
 [Русский README](README.ru.md) · [Research chronology](docs/research/CHRONOLOGY.md) · [Changelog](CHANGELOG.md) · [Current research status](docs/research/STATUS.md#english)
